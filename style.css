@@ -770,7 +770,7 @@ nav {
 /* Activities */
 .engagements-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    grid-template-columns: minmax(0, 2fr) minmax(0, 5fr);
     gap: 1rem;
 }
 
@@ -790,6 +790,7 @@ nav {
     background:
         radial-gradient(circle at 92% 10%, rgba(139, 92, 246, 0.14), transparent 28%),
         linear-gradient(145deg, #faf8ff, #eef2ff);
+    overflow-x: auto;
 }
 
 .engagement-group .section-title {
@@ -916,7 +917,8 @@ nav {
 /* Experiences */
 .experiences-list {
     display: grid;
-    grid-template-columns: repeat(4, 130px);
+    grid-auto-flow: column;
+    grid-auto-columns: 130px;
     justify-content: space-evenly;
     gap: 0.75rem;
     position: relative;
@@ -1533,6 +1535,12 @@ footer p {
 }
 
 /* Responsive */
+@media (max-width: 1120px) {
+    .engagements-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 980px) {
     .education-grid {
         grid-template-columns: 1fr;
@@ -1720,8 +1728,8 @@ footer p {
     }
 
     .experiences-list {
-        grid-template-columns: repeat(4, 100px);
-        min-width: 436px;
+        grid-auto-columns: 100px;
+        min-width: 548px;
     }
 
     .activity-item,

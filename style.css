@@ -1037,6 +1037,12 @@ nav {
     background: linear-gradient(145deg, #ffffff, #eef2ff);
 }
 
+.service-row:nth-child(3) {
+    border-color: #a7f3d0;
+    border-top-color: #10b981;
+    background: linear-gradient(145deg, #ffffff, #ecfdf5);
+}
+
 .service-row:hover {
     transform: translateY(-2px);
     box-shadow: var(--card-shadow-hover);
@@ -1064,6 +1070,11 @@ nav {
 .service-row:nth-child(2) .service-icon {
     background: #e0e7ff;
     color: #4338ca;
+}
+
+.service-row:nth-child(3) .service-icon {
+    background: #d1fae5;
+    color: #047857;
 }
 
 .service-label {
@@ -1099,6 +1110,11 @@ nav {
 .service-row:nth-child(2) .service-tags span {
     background: #eff6ff;
     color: #1d4ed8;
+}
+
+.service-row:nth-child(3) .service-tags span {
+    background: #ecfdf5;
+    color: #047857;
 }
 
 /* Honors */
@@ -1792,6 +1808,7 @@ footer p {
 
 .service-row { background: rgba(236, 254, 255, 0.58); }
 .service-row:nth-child(2) { background: rgba(238, 242, 255, 0.58); }
+.service-row:nth-child(3) { background: rgba(236, 253, 245, 0.58); }
 
 .email-card { background: rgba(255, 241, 242, 0.62); }
 .email-card:nth-child(2) { background: rgba(245, 243, 255, 0.62); }
@@ -1824,8 +1841,10 @@ footer p {
 .publication-category:nth-of-type(2) { background: rgba(245, 243, 255, 0.68); }
 .service-icon { background: rgba(207, 250, 254, 0.7); }
 .service-row:nth-child(2) .service-icon { background: rgba(224, 231, 255, 0.7); }
+.service-row:nth-child(3) .service-icon { background: rgba(209, 250, 229, 0.7); }
 .service-tags span { background: rgba(236, 254, 255, 0.7); }
 .service-row:nth-child(2) .service-tags span { background: rgba(239, 246, 255, 0.7); }
+.service-row:nth-child(3) .service-tags span { background: rgba(236, 253, 245, 0.7); }
 .email-icon { background: rgba(255, 228, 230, 0.72); }
 .email-card:nth-child(2) .email-icon { background: rgba(237, 233, 254, 0.72); }
 .expand-button { background: rgba(255, 255, 255, 0.68); }
